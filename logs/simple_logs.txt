@@ -1,0 +1,4 @@
+status=OK latency=120
+status=ERROR latency=300
+status=OK latency=95
+status=ERROR latency=450

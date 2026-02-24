@@ -1,0 +1,4 @@
+status=OK latency=120 region=us-east-1
+status=ERROR latency=350 region=eu-west-1
+status=OK latency=90 region=ap-south-1
+status=ERROR region=eu-west-1
